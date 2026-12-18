@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<link href="css/styles.css" rel="stylesheet" type="text/css" />
+<title>CINICSystems</title>
+<style>
+.container {
+    display: flex;
+    grid-template-columns: 150px 150px;
+    gap: 10px;
+}
+.checkbox-column {
+    flex-direction: column;
+    gap: 5px;
+    display: flex;
+}
+label { cursor: pointer; }
+#passwordBox, #moneyBox {
+    margin-top: 20px;
+    padding: 10px;
+    border: 1px solid black;
+    font-weight: bold;
+
+}
+#noteBox {
+    margin-left: 160px;
+    width: 50%;
+    margin-top: 10px;
+    text-align: center;
+    min-height: 1.2em;
+}
+</style>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"></head>
+
+<body bgcolor="#336699" text="#ffffff" link="#FFFFFF" vlink="#FFFFFF" alink="#CCCCCC">
+
+<div id="header"></div>
+
+<div id="menu">
+De Erfenis Password Generator
+</div>
+
+<div id="homepage"> 
+<br><br><br><br>
+<p>
+<b>De Erfenis Password Generator </b><span id="partName">(Airport Part)</span><br>
+<br>
+
+<b>Status: </b> 100% (Testing)<br>
+<b>Notes: </b> v0.2 (part 2 + part 3)<br>
+<b>Thanks to:</b> Claude<br>
+<br><br>
+
+</p>
+<p>
+Create a password for:
+<select id="partSelect">
+  <option value="2" selected="selected">Part 2 - Airport</option>
+  <option value="3">Part 3 - Las Vegas</option>
+</select>
+</p>
+<p>
+<select id="combo0">
+  <option>25</option>
+  <option>24</option>
+  <option>23</option>
+  <option>22</option>
+  <option>21</option>
+  <option>20</option>
+  <option>19</option>
+  <option>18</option>
+  <option>17</option>
+  <option>16</option>
+  <option>15</option>
+  <option>14</option>
+  <option>13</option>
+  <option>12</option>
+  <option>11</option>
+  <option>10</option>
+  <option>9</option>
+  <option>8</option>
+  <option>7</option>
+  <option>6</option>
+  <option>5</option>
+  <option>4</option>
+  <option>3</option>
+  <option>2</option>
+  <option selected="selected">1</option>
+  <option>0</option>
+</select>
+
+<select id="combo1">
+  <option>90</option>
+  <option>80</option>
+  <option>70</option>
+  <option>60</option>
+  <option selected="selected">50</option>
+  <option>40</option>
+  <option>30</option>
+  <option>20</option>
+  <option>10</option>
+  <option>00</option>
+</select>
+</p><div id="moneyBox" style="margin-left: 160px; width: 50%; text-align: center; border-color: white;">$150.-</div>
+<div id="part2Items">
+<h3 width="550" style="margin-left: 160px;">Items</h3><div class="container">
+
+  <div class="checkbox-column" id="col1" width="150" style="margin-left: 160px; text-align: left; display: flex;">
+    <div style="display: flex;"><input type="checkbox" data-index="0"><label>Cactus</label></div>
+    <div style="display: flex;"><input type="checkbox" data-index="1"><label>Candlestick</label></div>
+    <div style="display: flex;"><input type="checkbox" data-index="2"><label>Iron</label></div>
+    <div style="display: flex;"><input type="checkbox" data-index="3"><label>Trumpet</label></div>
+    <div style="display: flex;"><input type="checkbox" data-index="4"><label>Saw</label></div>
+    <div style="display: flex;"><input type="checkbox" data-index="5"><label>Photocamera</label></div>
+    <div style="display: flex;"><input type="checkbox" data-index="6"><label>Necklace</label></div>
+    <div style="display: flex;"><input type="checkbox" data-index="7"><label>flashlight</label></div>
+    <div style="display: flex;"><input type="checkbox" data-index="8"><label>Shoe</label></div>
+    <div style="display: flex;"><input type="checkbox" data-index="9"><label>Haircomb</label></div>
+    <div style="display: flex;"><input type="checkbox" data-index="10"><label>Horseshoe</label></div>
+    <div style="display: flex;"><input type="checkbox" data-index="11"><label>Bottle</label></div>
+  </div>
+
+  <div class="checkbox-column" id="col2" width="150" style="margin-left: 160px; text-align: left; display: flex;">
+    <div style="display: flex;"><input type="checkbox" data-index="12"><label>Teapot</label></div>
+    <div style="display: flex;"><input type="checkbox" data-index="13"><label>Axe</label></div>
+    <div style="display: flex;"><input type="checkbox" data-index="14"><label>Cat</label></div>
+    <div style="display: flex;"><input type="checkbox" data-index="15"><label>Radio</label></div>
+    <div style="display: flex;"><input type="checkbox" data-index="16"><label>Banana</label></div>
+    <div style="display: flex;"><input type="checkbox" data-index="17"><label>Passport</label></div>
+    <div style="display: flex;"><input type="checkbox" data-index="18"><label>Watch</label></div>
+    <div style="display: flex;"><input type="checkbox" data-index="19"><label>Pistol</label></div>
+    <div style="display: flex;"><input type="checkbox" data-index="20"><label>Check 1</label></div>
+    <div style="display: flex;"><input type="checkbox" data-index="21"><label>Check 2</label></div>
+    <div style="display: flex;"><input type="checkbox" data-index="22"><label>Pen</label></div>
+    <div style="display: flex;"><input type="checkbox" data-index="23"><label>Knive</label></div>
+  </div>
+
+</div>
+</div>
+<div id="part3Items">
+<h3 width="550" style="margin-left: 160px;">Items</h3><div class="container">
+
+  <div class="checkbox-column" id="col3" width="150" style="margin-left: 160px; text-align: left; display: flex;">
+    <div style="display: flex;"><input type="checkbox" id="cbPassport"><label>Passport</label></div>
+    <div style="display: flex;"><input type="checkbox" id="cbWatch"><label>Watch</label></div>
+  </div>
+
+</div>
+</div>
+<div id="passwordBox" style="margin-left: 160px; width: 50%; text-align: center; border-color: white;">Password = </div>
+<div id="noteBox"></div>
+
+<br><br><br><br><br>
+
+<br>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+
+// ---- shared helpers -------------------------------------------------------
+function getMoney() {
+    let c0 = $("combo0").value;
+    let c1 = $("combo1").value;
+    if (Number(c0 + c1) < 2550)
+        return Number(c0 + c1);
+    return Number(c0 + "50");
+}
+
+function popcount(x) {
+    let n = 0;
+    for (; x; x >>= 1) n += x & 1;
+    return n;
+}
+
+// 4 bytes -> 8 letters (A..P); per byte: low nibble first, then high nibble
+function toLetters(bytes) {
+    return bytes.map(b => String.fromCharCode(65 + (b & 15)) + String.fromCharCode(65 + (b >> 4))).join("");
+}
+
+// ---- Part 2 (Airport) -----------------------------------------------------
+// bytes: [items 0-7, items 8-15, items 16-21 + 2 check bits (bit 6,7), money/10]
+// checkbox c is bit  4*(c>>2) + 3 - (c&3)  of the 24 bit item field
+function makeCode2(money, checked) {
+    let b = [0, 0, 0, money / 10];
+    for (let c = 0; c < 24; c++) {
+        if (!checked[c]) continue;
+        let n = 4 * (c >> 2) + 3 - (c & 3);
+        b[n >> 3] |= 1 << (n & 7);
+    }
+    return toLetters(b);
+}
+
+// ---- Part 3 (Las Vegas) ---------------------------------------------------
+// bytes: [200 - money/10, 0, watch(bit 1) + passport(bit 2) + check bits (bit 6,7), money/10]
+// rules checked by the game: (c0 + c3) mod 256 = 200, (c2 >> 6) = min(3, floor(money / 456)) and max 8 bits set in bits 0-21
+function makeCode3(money, watch, passport) {
+    let c3 = money / 10;
+    let c0 = (200 - c3) & 255;
+    let check = Math.min(3, Math.floor(money / 456));
+    let c2 = (watch ? 2 : 0) | (passport ? 4 : 0) | (check << 6);
+    let bits = popcount(c0) + popcount(c2 & 0x3F);
+    return { code: toLetters([c0, 0, c2, c3]), bits: bits, c0: c0 };
+}
+
+// ---- page logic -----------------------------------------------------------
+let part = 2;
+const part2Boxes = [...document.querySelectorAll("#part2Items input[type=checkbox]")];
+
+function calculate2() {
+    let money = getMoney();
+    $("moneyBox").textContent = "$" + money + ".-";
+
+    if (money < 600) {
+        part2Boxes[20].checked = Math.floor(money / 200 / 2) % 2;
+        part2Boxes[21].checked = Math.floor(money / 200) % 2;
+    } else {
+        part2Boxes[20].checked = true;
+        part2Boxes[21].checked = true;
+    }
+
+    $("passwordBox").textContent = "Password = " + makeCode2(money, part2Boxes.map(cb => cb.checked));
+    $("noteBox").textContent = "";
+}
+
+function onCheck2() {
+    let items = 0;
+    for (let i = 0; i < 24; i++) {
+        if (part2Boxes[i].checked) items++;
+    }
+
+    if (items - ((part2Boxes[20].checked ? 1 : 0) + (part2Boxes[21].checked ? 1 : 0)) === 8) {
+        for (let i = 0; i < 24; i++) {
+            if (!part2Boxes[i].checked)
+                part2Boxes[i].parentElement.style.display = "none";
+        }
+    } else {
+        for (let i = 0; i < 24; i++) {
+            part2Boxes[i].parentElement.style.display = "";
+        }
+    }
+
+    calculate2();
+}
+
+function calculate3() {
+    let money = getMoney();
+    $("moneyBox").textContent = "$" + money + ".-";
+
+    let r = makeCode3(money, $("cbWatch").checked, $("cbPassport").checked);
+    if (r.bits > 8) {
+        $("passwordBox").textContent = "Password = -";
+        $("noteBox").textContent = "No valid password for this combination: $" + money + " needs check byte " + r.c0 +
+            " (" + popcount(r.c0) + " bits), together with the items that is " + r.bits +
+            " bits and the game allows 8. Remove an item or change the amount.";
+    } else {
+        $("passwordBox").textContent = "Password = " + r.code;
+        $("noteBox").textContent = "";
+    }
+}
+
+function calculate() {
+    if (part === 3) calculate3(); else calculate2();
+}
+
+function setPart(p) {
+    part = p;
+    $("part2Items").style.display = (p === 2) ? "" : "none";
+    $("part3Items").style.display = (p === 3) ? "" : "none";
+    $("partName").textContent = (p === 2) ? "(Airport Part)" : "(Las Vegas Part)";
+    calculate();
+}
+
+part2Boxes.forEach(cb => cb.addEventListener("change", onCheck2));
+$("cbPassport").addEventListener("change", calculate);
+$("cbWatch").addEventListener("change", calculate);
+$("combo0").addEventListener("change", calculate);
+$("combo1").addEventListener("change", calculate);
+if ($("partSelect")) $("partSelect").addEventListener("change", e => setPart(Number(e.target.value)));
+
+setPart(part);
+</script>
+
+<div id="footer">
+CINIC Systems
+<script type="text/javascript">document.write(new Date().getFullYear())</script>
+
+<br><br><br><br><br><br>
+De erfenis - Paniek in Las Vegas
+L'Héritage - Panique à Las Vegas
+The Inheritance - Panic in Las Vegas
+Die Erbschaft - Panik in Las Vegas
+La Herencia - Pánico en Las Vegas
+</div>
+
+</body></html>
